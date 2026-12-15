@@ -159,3 +159,28 @@
   added: '2026-10-21'
   last_checked: '2026-11-22'
   status: active
+- id: gbotranked
+  name: GBotRanked
+  url: https://gbotranked.com
+  category: guides
+  tags:
+  - safety
+  - directory
+  - templates
+  - plugins
+  review: Independent safety-first ranking of public Grok Bot templates and plugins, with Safety and Quality scores, reasons and a share-link checker.
+  review_i18n:
+    zh-CN: 独立的 Grok Bot 公开模板与插件安全优先排名站，提供 Safety 与 Quality 评分、评分理由和分享链接检查工具。
+    ja: 公開Grok Botテンプレートとプラグインを安全性優先で評価する独立系サイト。SafetyとQualityのスコア、理由、共有リンクチェッカーを提供。
+  tier: listed
+  language:
+  - en
+  author:
+    name: bugatsinho
+    handle: bugatsinho
+  source:
+    repo: bugatsinho/awesome-grokbots
+    license: CC0-1.0
+  added: '2026-12-15'
+  last_checked: '2026-12-15'
+  status: active

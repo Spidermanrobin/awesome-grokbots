@@ -7,7 +7,7 @@ A curated collection of real Grok Bot shares, skills, MCP connectors, and practi
 
 [Browse the site](https://spidermanrobin.github.io/awesome-grokbots/) · [Contribute](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 Bots | 13 Skills & MCP | 7 Guides
+41 Bots | 13 Skills & MCP | 8 Guides
 
 ## Review policy
 
@@ -103,6 +103,7 @@ Weekly picks will appear here after a maintainer reviews the workflows. Explore 
 | Resources | Editorial note | Author | Review tier | Source / Metadata license | Link checked |
 | --- | --- | --- | --- | --- | --- |
 | [Content Grokbot kit](https://github.com/xander-using-ai-to-scale/content-grokbot) | A content-workflow kit to inspect when building a publishing routine. | xander-using-ai-to-scale | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
+| [GBotRanked](https://gbotranked.com) | Independent safety-first ranking of public Grok Bot templates and plugins, with Safety and Quality scores, reasons and a share-link checker. | bugatsinho | Listed | [bugatsinho/awesome-grokbots](https://github.com/bugatsinho/awesome-grokbots) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-15 |
 | [Grok Bot fleet ops lessons](https://github.com/jasonpalmer1/grok-fleet-lessons) | Field lessons for keeping a multi-bot setup understandable and manageable. | jasonpalmer1 | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Grok Bot 蓝皮书](https://github.com/rockyzhuo/grok-bot-blue-book) | A Chinese-language reference for exploring Grok Bot workflows. | rockyzhuo | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Grokbot Field Guide](https://github.com/tal-giladi/grokbot-field-guide) | Eight use cases to help turn a broad idea into a concrete workflow. | tal-giladi | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
