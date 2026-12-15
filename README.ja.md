@@ -7,7 +7,7 @@
 
 [サイトを見る](https://spidermanrobin.github.io/awesome-grokbots/) · [貢献する](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 ボット | 13 スキル・MCP | 7 ガイド
+41 ボット | 13 スキル・MCP | 8 ガイド
 
 ## レビュー方針
 
@@ -103,6 +103,7 @@
 | リソース | ひとことレビュー | 作者 | レビュー段階 | 出典 / メタデータのライセンス | リンク確認 |
 | --- | --- | --- | --- | --- | --- |
 | [Content Grokbot kit](https://github.com/xander-using-ai-to-scale/content-grokbot) | 公開の習慣を組み立てる際に参考になるコンテンツ制作キット。 | xander-using-ai-to-scale | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
+| [GBotRanked](https://gbotranked.com) | 公開Grok Botテンプレートとプラグインを安全性優先で評価する独立系サイト。SafetyとQualityのスコア、理由、共有リンクチェッカーを提供。 | bugatsinho | 掲載済み | [bugatsinho/awesome-grokbots](https://github.com/bugatsinho/awesome-grokbots) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-15 |
 | [Grok Bot fleet ops lessons](https://github.com/jasonpalmer1/grok-fleet-lessons) | 複数ボットの構成を理解しやすく保つ運用の知見。 | jasonpalmer1 | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Grok Bot 蓝皮书](https://github.com/rockyzhuo/grok-bot-blue-book) | Grok Botの作業フローを学ぶ中国語の参考資料。 | rockyzhuo | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Grokbot Field Guide](https://github.com/tal-giladi/grokbot-field-guide) | 8つのユースケースで大まかな案を具体的な作業に。 | tal-giladi | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |

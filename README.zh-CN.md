@@ -7,7 +7,7 @@
 
 [浏览网站](https://spidermanrobin.github.io/awesome-grokbots/) · [参与贡献](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 机器人 | 13 技能与 MCP | 7 指南
+41 机器人 | 13 技能与 MCP | 8 指南
 
 ## 评审原则
 
@@ -103,6 +103,7 @@
 | 资源 | 精选短评 | 作者 | 评审等级 | 来源 / 元数据许可 | 链接检查 |
 | --- | --- | --- | --- | --- | --- |
 | [Content Grokbot kit](https://github.com/xander-using-ai-to-scale/content-grokbot) | 搭建内容发布流程时可参考的工作流套件。 | xander-using-ai-to-scale | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
+| [GBotRanked](https://gbotranked.com) | 独立的 Grok Bot 公开模板与插件安全优先排名站，提供 Safety 与 Quality 评分、评分理由和分享链接检查工具。 | bugatsinho | 已收录 | [bugatsinho/awesome-grokbots](https://github.com/bugatsinho/awesome-grokbots) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-15 |
 | [Grok Bot fleet ops lessons](https://github.com/jasonpalmer1/grok-fleet-lessons) | 让多机器人配置易于理解与管理的实践经验。 | jasonpalmer1 | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Grok Bot 蓝皮书](https://github.com/rockyzhuo/grok-bot-blue-book) | 探索 Grok Bot 工作流的中文参考资料。 | rockyzhuo | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Grokbot Field Guide](https://github.com/tal-giladi/grokbot-field-guide) | 用八个使用场景把宽泛想法变为具体流程。 | tal-giladi | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
