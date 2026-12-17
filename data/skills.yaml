@@ -294,11 +294,10 @@
   - energy
   - power-grid
   - site-selection
-  review: Live data-center site-selection layer; DCPI scores daily grid-power availability across 300+ markets via
-    MCP.
+  review: DC Hub is the orchestration layer for data center and energy intelligence; DC Hub Capacity Source listings now show up in AI-agent capacity answers, matched by size and city.
   review_i18n:
-    zh-CN: 数据中心选址实时数据层；DCPI 每日评估 300+ 市场的电网电力可用性，通过 MCP 接入。
-    ja: データセンター立地のライブデータ層。DCPIは300以上の市場の電力確保しやすさを日次スコア化し、MCPで接続。
+    zh-CN: DC Hub 是数据中心与能源情报的编排层；DC Hub Capacity Source 挂牌现已出现在 AI 智能体的容量回答中，按规模和城市匹配。
+    ja: DC Hubはデータセンターとエネルギーのインテリジェンスを束ねるオーケストレーションレイヤーです。DC Hub Capacity Source の掲載情報は、AIエージェントの容量に関する回答に表示されるようになり、規模と都市で照合されます。
   tier: listed
   language:
   - en
