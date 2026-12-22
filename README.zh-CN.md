@@ -7,7 +7,7 @@
 
 [浏览网站](https://spidermanrobin.github.io/awesome-grokbots/) · [参与贡献](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 机器人 | 13 技能与 MCP | 7 指南
+42 机器人 | 13 技能与 MCP | 7 指南
 
 ## 评审原则
 
@@ -35,6 +35,7 @@
 | [Portfolio Adviser](https://x.ai/bot/FRPgDTB8gD_iSm6aWIp_Z) | 把持仓、市场新闻与再平衡问题集中整理。 | Avid | 已收录 | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Quant Backtest Lab · 量化回测台](https://x.ai/bot/TolT21zChD6bYj0ZEA7pE) | 将交易想法转为明确规则与考虑成本的回测。 | jack | 已收录 | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Rental Investor Research Desk](https://x.ai/bot/L7E3Eh2-CBKZbq4EsO6mt) | 按条件筛选出租房源，整理投资测算资料。 | Tom | 已收录 | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
+| [Zambo Receipt Bot](https://x.ai/bot/AXD8poR15Ozom1w8jJrcm) | 为你的 Grok Bot 完成的每项工作收集、核验并归档防篡改的 Zambo 收据，每晚发送摘要，并生成一条客户可接受或标记的交接链接。 | Brennan Zambo | 已收录 | [zambodotdev/awesome-grokbots](https://github.com/zambodotdev/awesome-grokbots) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-22 |
 
 ## 研究与洞察
 
