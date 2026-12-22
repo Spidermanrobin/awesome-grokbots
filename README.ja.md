@@ -7,7 +7,7 @@
 
 [サイトを見る](https://spidermanrobin.github.io/awesome-grokbots/) · [貢献する](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 ボット | 13 スキル・MCP | 7 ガイド
+42 ボット | 13 スキル・MCP | 7 ガイド
 
 ## レビュー方針
 
@@ -35,6 +35,7 @@
 | [Portfolio Adviser](https://x.ai/bot/FRPgDTB8gD_iSm6aWIp_Z) | 保有資産、市場ニュース、リバランスの検討を一か所に。 | Avid | 掲載済み | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Quant Backtest Lab · 量化回测台](https://x.ai/bot/TolT21zChD6bYj0ZEA7pE) | 売買アイデアを明確なルールとコストを考慮した検証に。 | jack | 掲載済み | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Rental Investor Research Desk](https://x.ai/bot/L7E3Eh2-CBKZbq4EsO6mt) | 条件に合う賃貸物件を絞り、投資判断の調査を整理。 | Tom | 掲載済み | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
+| [Zambo Receipt Bot](https://x.ai/bot/AXD8poR15Ozom1w8jJrcm) | Grok Bot が行う各ジョブの改ざん検知可能な Zambo レシートを収集・検証・記録し、夜間ダイジェストと、顧客が Accept または Flag できる引き渡しリンクを 1 本作ります。 | Brennan Zambo | 掲載済み | [zambodotdev/awesome-grokbots](https://github.com/zambodotdev/awesome-grokbots) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-22 |
 
 ## 調査・インサイト
 

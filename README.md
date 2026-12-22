@@ -7,7 +7,7 @@ A curated collection of real Grok Bot shares, skills, MCP connectors, and practi
 
 [Browse the site](https://spidermanrobin.github.io/awesome-grokbots/) · [Contribute](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 Bots | 13 Skills & MCP | 7 Guides
+42 Bots | 13 Skills & MCP | 7 Guides
 
 ## Review policy
 
@@ -35,6 +35,7 @@ Weekly picks will appear here after a maintainer reviews the workflows. Explore 
 | [Portfolio Adviser](https://x.ai/bot/FRPgDTB8gD_iSm6aWIp_Z) | Connects holdings, market news, and rebalancing questions in one place. | Avid | Listed | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Quant Backtest Lab · 量化回测台](https://x.ai/bot/TolT21zChD6bYj0ZEA7pE) | Turns trading ideas into explicit rules and cost-aware research backtests. | jack | Listed | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Rental Investor Research Desk](https://x.ai/bot/L7E3Eh2-CBKZbq4EsO6mt) | Screens rental listings against your criteria and organizes underwriting research. | Tom | Listed | [kydlikebtc/awesome-grokbot](https://github.com/kydlikebtc/awesome-grokbot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
+| [Zambo Receipt Bot](https://x.ai/bot/AXD8poR15Ozom1w8jJrcm) | Collects, verifies, and files tamper-evident Zambo receipts for every job your Grok Bots run, with a nightly digest and one handover link a client can Accept or Flag. | Brennan Zambo | Listed | [zambodotdev/awesome-grokbots](https://github.com/zambodotdev/awesome-grokbots) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-22 |
 
 ## Research & insights
 

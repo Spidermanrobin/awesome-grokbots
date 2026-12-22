@@ -941,3 +941,28 @@
   added: '2026-10-21'
   last_checked: '2026-11-22'
   status: active
+- id: zambo-receipt-bot
+  name: Zambo Receipt Bot
+  url: https://x.ai/bot/AXD8poR15Ozom1w8jJrcm
+  category: finance
+  tags:
+  - receipts
+  - bookkeeping
+  - operations
+  - verification
+  review: Collects, verifies, and files tamper-evident Zambo receipts for every job your Grok Bots run, with a nightly digest and one handover link a client can Accept or Flag.
+  review_i18n:
+    zh-CN: 为你的 Grok Bot 完成的每项工作收集、核验并归档防篡改的 Zambo 收据，每晚发送摘要，并生成一条客户可接受或标记的交接链接。
+    ja: Grok Bot が行う各ジョブの改ざん検知可能な Zambo レシートを収集・検証・記録し、夜間ダイジェストと、顧客が Accept または Flag できる引き渡しリンクを 1 本作ります。
+  tier: listed
+  language:
+  - und
+  author:
+    name: Brennan Zambo
+    handle: brennanzambo
+  source:
+    repo: zambodotdev/awesome-grokbots
+    license: CC0-1.0
+  added: '2026-12-22'
+  last_checked: '2026-12-22'
+  status: active
