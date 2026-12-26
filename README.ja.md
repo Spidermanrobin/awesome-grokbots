@@ -7,7 +7,7 @@
 
 [サイトを見る](https://spidermanrobin.github.io/awesome-grokbots/) · [貢献する](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 ボット | 13 スキル・MCP | 7 ガイド
+41 ボット | 14 スキル・MCP | 7 ガイド
 
 ## レビュー方針
 
@@ -90,6 +90,7 @@
 | [Figma Grok](https://github.com/SIMPL-Automation/figma-grok) | デザインの背景とコンポーネント情報を作業に取り込む。 | SIMPL-Automation | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Fintable](https://github.com/ibnIrshad/fintable-grok-plugin) | MCP経由で銀行取引、残高、投資データを確認。 | ibnIrshad | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Firecrawl](https://github.com/firecrawl/firecrawl-grok-plugin) | ウェブページを調査に使える構造化データに。 | firecrawl | 掲載済み | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
+| [GrokBot Dock](https://github.com/lucioamor/grokbot-dock) | Codex、Claude Code、Grok Build などローカルのエージェントから Grok Bot に質問し、返信を共有の Drive 受信箱に集める CLI、プラグイン、MCP サーバー。 | Lucio Amorim | 掲載済み | [lucioamor/grokbot-dock](https://github.com/lucioamor/grokbot-dock) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-26 |
 | [imagine-mcp](https://github.com/Archive228/imagine-mcp) | 画像・動画・音声の生成に永続URLと費用の記録を添える。 | Archive228 | 掲載済み | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
 | [overnight](https://github.com/Archive228/overnight) | 6体のボットで短編動画を作り、公開前に人が承認。 | Archive228 | 掲載済み | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
 | [Pallyy](https://github.com/pallyysocial/pallyy-agent) | 下書きと公開の流れを支えるSNS予約投稿コネクター。 | pallyysocial | 掲載済み | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |

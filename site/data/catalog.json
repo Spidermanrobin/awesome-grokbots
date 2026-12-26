@@ -2,15 +2,15 @@
   "name": "awesome Grok Bot",
   "repository": "https://github.com/Spidermanrobin/awesome-grokbots",
   "schema_version": 1,
-  "last_checked": "2026-11-22",
+  "last_checked": "2026-12-26",
   "counts": {
     "bots": 41,
-    "skills": 13,
+    "skills": 14,
     "guides": 7
   },
   "licenses": {
     "CC-BY-4.0": 5,
-    "CC0-1.0": 56
+    "CC0-1.0": 57
   },
   "entries": [
     {
@@ -1474,6 +1474,39 @@
       },
       "added": "2026-10-21",
       "last_checked": "2026-11-22",
+      "status": "active",
+      "kind": "skills"
+    },
+    {
+      "id": "grokbot-dock",
+      "name": "GrokBot Dock",
+      "url": "https://github.com/lucioamor/grokbot-dock",
+      "category": "skills",
+      "tags": [
+        "cli",
+        "mcp",
+        "bridge",
+        "inbox"
+      ],
+      "review": "CLI, plugins and MCP server to ask Grok Bot from Codex, Claude Code, Grok Build and other local agents, with replies in a shared Drive inbox.",
+      "review_i18n": {
+        "zh-CN": "命令行、插件与 MCP 服务器，让 Codex、Claude Code、Grok Build 等本地代理向 Grok Bot 提问，回复汇入共享的 Drive 收件箱。",
+        "ja": "Codex、Claude Code、Grok Build などローカルのエージェントから Grok Bot に質問し、返信を共有の Drive 受信箱に集める CLI、プラグイン、MCP サーバー。"
+      },
+      "tier": "listed",
+      "language": [
+        "en"
+      ],
+      "author": {
+        "name": "Lucio Amorim",
+        "handle": "lucioamor"
+      },
+      "source": {
+        "repo": "lucioamor/grokbot-dock",
+        "license": "CC0-1.0"
+      },
+      "added": "2026-12-26",
+      "last_checked": "2026-12-26",
       "status": "active",
       "kind": "skills"
     },

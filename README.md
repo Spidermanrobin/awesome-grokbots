@@ -7,7 +7,7 @@ A curated collection of real Grok Bot shares, skills, MCP connectors, and practi
 
 [Browse the site](https://spidermanrobin.github.io/awesome-grokbots/) · [Contribute](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 Bots | 13 Skills & MCP | 7 Guides
+41 Bots | 14 Skills & MCP | 7 Guides
 
 ## Review policy
 
@@ -90,6 +90,7 @@ Weekly picks will appear here after a maintainer reviews the workflows. Explore 
 | [Figma Grok](https://github.com/SIMPL-Automation/figma-grok) | Bring design context and component information into an agent workflow. | SIMPL-Automation | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Fintable](https://github.com/ibnIrshad/fintable-grok-plugin) | Explore bank transactions, balances, and investment data through MCP. | ibnIrshad | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Firecrawl](https://github.com/firecrawl/firecrawl-grok-plugin) | Turn web pages into structured material for research workflows. | firecrawl | Listed | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
+| [GrokBot Dock](https://github.com/lucioamor/grokbot-dock) | CLI, plugins and MCP server to ask Grok Bot from Codex, Claude Code, Grok Build and other local agents, with replies in a shared Drive inbox. | Lucio Amorim | Listed | [lucioamor/grokbot-dock](https://github.com/lucioamor/grokbot-dock) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-26 |
 | [imagine-mcp](https://github.com/Archive228/imagine-mcp) | Image, video, and speech generation with persistent output URLs and cost receipts. | Archive228 | Listed | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
 | [overnight](https://github.com/Archive228/overnight) | A six-bot short-video workflow with a human approval step before publishing. | Archive228 | Listed | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
 | [Pallyy](https://github.com/pallyysocial/pallyy-agent) | A social scheduling connector for drafts and publishing workflows. | pallyysocial | Listed | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
