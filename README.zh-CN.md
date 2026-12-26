@@ -7,7 +7,7 @@
 
 [浏览网站](https://spidermanrobin.github.io/awesome-grokbots/) · [参与贡献](CONTRIBUTING.md) · [JSON](dist/catalog.json) · [llms.txt](llms.txt)
 
-41 机器人 | 13 技能与 MCP | 7 指南
+41 机器人 | 14 技能与 MCP | 7 指南
 
 ## 评审原则
 
@@ -90,6 +90,7 @@
 | [Figma Grok](https://github.com/SIMPL-Automation/figma-grok) | 把设计上下文与组件信息引入智能体工作流。 | SIMPL-Automation | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Fintable](https://github.com/ibnIrshad/fintable-grok-plugin) | 通过 MCP 查看银行交易、余额与投资数据。 | ibnIrshad | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
 | [Firecrawl](https://github.com/firecrawl/firecrawl-grok-plugin) | 把网页整理为研究工作流可用的结构化资料。 | firecrawl | 已收录 | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
+| [GrokBot Dock](https://github.com/lucioamor/grokbot-dock) | 命令行、插件与 MCP 服务器，让 Codex、Claude Code、Grok Build 等本地代理向 Grok Bot 提问，回复汇入共享的 Drive 收件箱。 | Lucio Amorim | 已收录 | [lucioamor/grokbot-dock](https://github.com/lucioamor/grokbot-dock) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-12-26 |
 | [imagine-mcp](https://github.com/Archive228/imagine-mcp) | 生成图片、视频与语音，提供持久输出链接和费用凭据。 | Archive228 | 已收录 | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
 | [overnight](https://github.com/Archive228/overnight) | 六个机器人协作制作短视频，发布前需人工审核。 | Archive228 | 已收录 | [ZeroPointRepo/awesome-grok-bot](https://github.com/ZeroPointRepo/awesome-grok-bot) · [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/)<br>ZeroPointRepo/awesome-grok-bot contributors. Metadata normalized; reviews rewritten and translated. | 2026-11-22 |
 | [Pallyy](https://github.com/pallyysocial/pallyy-agent) | 面向草稿与发布工作流的社交排程连接器。 | pallyysocial | 已收录 | [RongleCat/awesome-grok-bot](https://github.com/RongleCat/awesome-grok-bot) · [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) | 2026-11-22 |
