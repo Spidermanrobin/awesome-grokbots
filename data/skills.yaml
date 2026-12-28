@@ -311,3 +311,28 @@
   added: '2026-11-06'
   last_checked: '2026-11-22'
   status: active
+- id: downalert-skill
+  name: DownAlert skill
+  url: https://github.com/downalert/downalert-skill
+  category: skills
+  tags:
+  - monitoring
+  - status
+  - outages
+  - mcp
+  review: Portable skill for checking live status, latency, and outages across 71 AI, MCP, and infrastructure services.
+  review_i18n:
+    zh-CN: 便携技能，用于检查 71 项 AI、MCP 和基础设施服务的实时状态、延迟和故障。
+    ja: 71 の AI、MCP、インフラサービスのライブ状態、レイテンシ、障害を確認するためのポータブルスキル。
+  tier: listed
+  language:
+  - en
+  author:
+    name: DownAlert
+    handle: downalert
+  source:
+    repo: downalert/downalert-skill
+    license: CC0-1.0
+  added: '2026-12-28'
+  last_checked: '2026-12-28'
+  status: active
